@@ -3,6 +3,7 @@ import java.util.Scanner;
 import java.io.IOException;
 import java.io.File;
 import java.io.FileNotFoundException;
+import java.util.Arrays;
 
 class Domanda {
     int livelli = 3;
@@ -50,8 +51,11 @@ class Giocatore {
 
 class GestoreDomande {
     Domanda[] domande;
+    boolean[] poste;
     Giocatore giocatore;
-
+    
+    GestoreDomande(){}
+    
     GestoreDomande(Domanda[] domande, Giocatore giocatore) {
         this.domande = (domande != null) ? domande : new Domanda[0];
         this.giocatore = (giocatore != null) ? giocatore : new Giocatore(null);
@@ -65,11 +69,29 @@ class GestoreDomande {
         return false;
     }
 
-    void leggiCSV(Scanner scanner){
+
+    void leggiCSV(Scanner scanner) {
+        try (Scanner counter = new Scanner(new File("domande.csv"))) {
+            int n = 0;
+            while (counter.hasNextLine()) { counter.nextLine(); n++; }
+            domande = new Domanda[n];
+            poste = new boolean[n];
+        } catch (FileNotFoundException e) {
+            System.out.println("Errore nella lettura del file");
+            return;
+        }
+
         try (Scanner fileReader = new Scanner(new File("domande.csv"))) {
+            int i = 0;
+            String[] c = fileReader.nextLine().split(",");
             while (fileReader.hasNextLine()) {
-                String linea = scanner.nextLine();
-                String[] campi = linea.split(",");
+                c = fileReader.nextLine().split(",");
+                domande[i++] = new Domanda(
+                    Integer.parseInt(c[0]),
+                    Integer.parseInt(c[6]),
+                    c[1],
+                    new String[] {c[2], c[3], c[4], c[5]});
+                System.out.println(domande[i-1].ottieniDomanda());
             }
         } catch (FileNotFoundException e) {
             System.out.println("Errore nella lettura del file");
@@ -77,7 +99,7 @@ class GestoreDomande {
     }
 
     void stampaDomanda(int livello){
-
+        
     }
 
     void gioca(Scanner sc){
@@ -91,11 +113,9 @@ class GestoreDomande {
 
 public class ChiVuolEssereMilionario {
     public static void main(String[] args) {
+        GestoreDomande gdn = new GestoreDomande();
         Scanner sc = new Scanner(System.in);
-        /*
-        GestoreDomande gestoreDomande = new GestoreDomande();
-        gestoreDomande.gioca(sc);
-        */
+        gdn.leggiCSV(sc);
         sc.close();
     }
 }
