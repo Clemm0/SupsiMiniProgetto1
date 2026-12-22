@@ -1,11 +1,60 @@
 Livello,Domanda,Risposta 1,Risposta 2,Risposta 3,Risposta 4,Risposta Corretta
 0,Qual è la capitale dell'Italia?,Roma,Milano,Torino,Napoli,0
-1,Quale pianeta è più vicino al Sole?,Mercurio,Venere,Terra,Marte,1
-2,Chi scrisse "Romeo e Giulietta"?,William Shakespeare,Charles Dickens,Jane Austen,Fyodor Dostoevsky,0
-0,Quanti continenti ci sono sulla Terra?,4,6,7,5,2
-1,Quale elemento chimico ha simbolo "O"?,Ossigeno,Azoto,Idrogeno,Carbonio,0
-2,Qual è la lingua più parlata al mondo?,Cinese Mandarino,Spagnolo,Inglese,Hindi,2
-0,Cosa rappresenta il simbolo matematico "π"?,Il numero pi greco,La radice quadrata,L'infinito,Il reciproco di un numero positivo,0
-1,Quale grande oceano si trova ad est dell'Africa?,Oceano Atlantico,Oceano Indiano,Oceano Pacifico,Oceano Artico,1
-2,Quale famosa opera d'arte è esposta alla Galleria degli Uffizi a Firenze?,La Nascita di Venere,La Gioconda,Il David di Michelangelo,La Notte di Raffaello,0
-0,Quanto è lungo il fiume più lungo del mondo (il Rio delle Amazzoni)?,6.315 km,7.062 km,4.135 km,8.679 km,3
+0,Cosa rappresenta il simbolo matematico π?,Il numero pi greco,La radice quadrata,L'infinito,Il reciproco di un numero positivo,0
+0,Quale animale è famoso per il suo lungo collo?,Elefante,Giraffa,Leone,Zebra,1
+0,Quanti giorni ci sono in una settimana?,5,6,7,8,2
+0,Quale colore si ottiene mescolando blu e giallo?,Viola,Arancione,Verde,Rosso,2
+0,In quale stagione cadono generalmente le foglie dagli alberi?,Primavera,Estate,Autunno,Inverno,2
+0,Qual è il pianeta su cui viviamo?,Marte,Terra,Venere,Giove,1
+0,Quante ruote ha normalmente una bicicletta?,Una,Due,Tre,Quattro,1
+0,Quale strumento si usa per misurare la temperatura?,Bilancia,Termometro,Barometro,Cronometro,1
+0,Quanti mesi ha un anno?,11,13,12,10,2
+0,Quale animale fa le uova?,Cavallo,Gatto,Cane,Gallina,3
+0,Di che colore è una banana matura?,Blu,Gialla,Nera,Viola,1
+0,Quanti minuti ci sono in un'ora?,60,100,90,30,0
+0,Quale organo usiamo per vedere?,Occhi,Orecchie,Lingua,Naso,0
+0,In quale stagione fa generalmente più caldo in Italia?,Inverno,Autunno,Estate,Primavera,2
+0,Quanto fa 7 + 5?,12,13,11,14,0
+0,"Qual è il contrario di ""alto""?",Basso,Stretto,Largo,Lungo,0
+0,Quale insetto produce il miele?,Formica,Zanzara,Mosca,Ape,3
+0,Quante dita ha normalmente una mano umana?,Sei,Quattro,Dieci,Cinque,3
+1,Quale pianeta è più vicino al Sole?,Mercurio,Venere,Terra,Marte,0
+1,Quale elemento chimico ha simbolo O?,Ossigeno,Azoto,Idrogeno,Carbonio,0
+1,Quale grande oceano si trova a est dell'Africa?,Oceano Atlantico,Oceano Indiano,Oceano Pacifico,Oceano Artico,1
+1,Qual è la capitale del Canada?,Toronto,Vancouver,Ottawa,Montreal,2
+1,Quanti lati ha un esagono?,Cinque,Sei,Sette,Otto,1
+1,Chi ha dipinto la volta della Cappella Sistina?,Leonardo da Vinci,Raffaello,Michelangelo,Caravaggio,2
+1,Qual è il gas più abbondante nell'atmosfera terrestre?,Ossigeno,Anidride carbonica,Azoto,Idrogeno,2
+1,In quale paese si trova la città di Kyoto?,Cina,Corea del Sud,Thailandia,Giappone,3
+1,Quale organo del corpo umano pompa il sangue?,Polmone,Fegato,Cuore,Rene,2
+1,Quale lingua ha il maggior numero di parlanti madrelingua al mondo?,Cinese mandarino,Spagnolo,Inglese,Hindi,0
+1,Quale fiume sudamericano contende al Nilo il primato di fiume più lungo del mondo?,Orinoco,Rio delle Amazzoni,Paraná,São Francisco,1
+1,Qual è la capitale dell'Australia?,Melbourne,Canberra,Sydney,Perth,1
+1,Chi ha scritto la Divina Commedia?,Francesco Petrarca,Dante Alighieri,Ludovico Ariosto,Giovanni Boccaccio,1
+1,Qual è il pianeta più grande del Sistema Solare?,Terra,Giove,Saturno,Nettuno,1
+1,In quale anno Cristoforo Colombo raggiunse le Americhe?,1492,1453,1520,1498,0
+1,Qual è la formula chimica dell'acqua?,NaCl,H2O,CO2,O2,1
+1,Quale montagna è la più alta della Terra sul livello del mare?,Everest,K2,Kilimangiaro,Monte Bianco,0
+1,Quanti gradi misura un angolo retto?,45,180,360,90,3
+1,Chi ha dipinto la Gioconda?,Raffaello,Michelangelo,Leonardo da Vinci,Tiziano,2
+1,Qual è la moneta ufficiale del Giappone?,Yuan,Baht,Won,Yen,3
+2,Chi scrisse Romeo e Giulietta?,William Shakespeare,Charles Dickens,Jane Austen,Fëdor Dostoevskij,0
+2,Quale famosa opera di Sandro Botticelli è esposta alla Galleria degli Uffizi?,La Nascita di Venere,La Gioconda,Il David,La Scuola di Atene,0
+2,In quale anno cadde il Muro di Berlino?,1987,1989,1991,1993,1
+2,Quale scienziato formulò le tre leggi del moto?,Albert Einstein,Galileo Galilei,Isaac Newton,Nikola Tesla,2
+2,Qual è il più grande satellite naturale di Saturno?,Europa,Titano,Ganimede,Callisto,1
+2,Quale trattato del 1648 pose fine alla Guerra dei Trent'anni?,Trattato di Utrecht,Pace di Vestfalia,Trattato di Versailles,Pace di Augusta,1
+2,Con quale metodo si dimostra classicamente che la radice quadrata di 2 è irrazionale?,Per induzione,Per assurdo,Per calcolo diretto dei decimali,Con un controesempio,1
+2,Quale compositore scrisse il ciclo di opere L'anello del Nibelungo?,Giuseppe Verdi,Richard Wagner,Giacomo Puccini,Johann Sebastian Bach,1
+2,Quale città fu la capitale dell'Impero bizantino?,Atene,Roma,Costantinopoli,Alessandria,2
+2,Quale elemento chimico ha numero atomico 26?,Rame,Ferro,Nichel,Zinco,1
+2,In quale anno iniziò la Rivoluzione francese?,1804,1776,1815,1789,3
+2,Quale organello cellulare produce la maggior parte dell'ATP?,Apparato di Golgi,Nucleo,Ribosoma,Mitocondrio,3
+2,Qual è il simbolo chimico del potassio?,Po,P,K,Pt,2
+2,"Chi scrisse ""Il fu Mattia Pascal""?",Luigi Pirandello,Italo Svevo,Giovanni Verga,Gabriele D'Annunzio,0
+2,Quale numero in base 10 corrisponde al binario 1010?,5,10,8,12,1
+2,"Quale filosofo scrisse la ""Critica della ragion pura""?",Friedrich Hegel,René Descartes,Immanuel Kant,John Locke,2
+2,Qual è la capitale della Nuova Zelanda?,Hamilton,Auckland,Christchurch,Wellington,3
+2,Chi è il principale autore della teoria della relatività generale?,Isaac Newton,Max Planck,Niels Bohr,Albert Einstein,3
+2,Quale impero fu conquistato da Francisco Pizarro?,Civiltà Maya,Impero Inca,Impero Azteco,Impero Ottomano,1
+2,Quale vitamina viene sintetizzata dalla pelle grazie alla luce solare?,Vitamina D,Vitamina A,Vitamina C,Vitamina K,0
